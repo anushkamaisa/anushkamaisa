@@ -24,7 +24,7 @@ Passionate about building AI-powered, Full Stack, and Data-Driven applications t
 
 🏆 Smart India Hackathon (SIH'24) Finalist
 
-💻 Solved 300+ Coding Problems
+💻 Solved 100+ Coding Problems
 
 📜 Multiple Industry Certifications in AI, Cloud, and Software Development
 
